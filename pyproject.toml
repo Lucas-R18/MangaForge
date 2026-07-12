@@ -1,0 +1,23 @@
+[project]
+name = "folder-organizer"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Lucas Rodrigues",email = "lucas.srodrigues1805@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pandas (>=3.0.3,<4.0.0)",
+    "ipykernel (>=7.3.0,<8.0.0)",
+    "pathlib (>=1.0.1,<2.0.0)",
+    "pyspark (>=4.1.2,<5.0.0)",
+    "duckdb (>=1.5.4,<2.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "folder_organizer", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
